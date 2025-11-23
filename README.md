@@ -4,7 +4,7 @@ nursery_website_html.html
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VITHAIKKUM KADAVUL Nursery</title>
+    <title>VITHAIKKUM KADAVUL NURSERY</title>
     <style>
         body {
             margin: 0;
@@ -70,7 +70,7 @@ nursery_website_html.html
 </head>
 <body>
     <header>
-        <h1>VITHAIKKUM KADAVUL Nursery</h1>
+        <h1>VITHAIKKUM KADAVUL NURSERY</h1>
         <p>“Vithaikal Ovvontrum Perayutham” (விதைகள் ஒவ்வொன்றும் பேராயுதம்)</p>
     </header>
 
@@ -103,7 +103,7 @@ nursery_website_html.html
         </ul>
 
         <p>
-            Our nursery is committed to providing quality seeds and seedlings for farmers, commercial growers, and government projects.
+            Our nursery is committed to providing quality seeds and seedlings for farmers and commercial growers.
             With modern cultivation practices and strict quality control, we deliver healthy, vigorous seedlings ready for transplanting.
         </p>
     </section>
@@ -112,8 +112,8 @@ nursery_website_html.html
         <h2>Our Products</h2>
         <ul>
             <li>Marigold Seedlings – All varieties</li>
-            <li>Vegetable Seedlings – F1 Hybrid seeds (Tomato, Brinjal, Chili, Cucumber, etc.)</li>
-            <li>Ornamental Plants – Flowering & foliage plants</li>
+            <li>Vegetable Seedlings – All F1 Hybrid seeds and Nattu Vithaikal (Tomato, Brinjal, Chili, Cucumber, etc.)</li>
+            <li>Ornamental Plants – Flowering & Foliage plants</li>
         </ul>
     </section>
 
@@ -122,20 +122,19 @@ nursery_website_html.html
         <ul>
             <li>Seedling Supply</li>
             <li>Bulk Seed Supply</li>
-            <li>Door Delivery</li>
             <li>Contract Growing for Farms & Projects</li>
         </ul>
     </section>
 
     <section id="contact" class="section">
         <h2>Contact Us</h2>
-        <p><strong>Location:</strong> Keelauppilikundu (Near Madurai Airport), Virudhunagar, Tamil Nadu, India.</p>
+        <p><strong>Location:</strong> Keelauppilikundu Village (Near Madurai Airport), Virudhunagar - 626115, Tamil Nadu, India.</p>
         <p><strong>Phone:</strong> XXXXXXXXXX</p>
         <p><strong>Email:</strong> vithaikkaumkadavul@gmail.com</p>
     </section>
 
     <footer>
-        <p>© 2025 VITHAIKKUM KADAVUL Nursery. All Rights Reserved.</p>
+        <p>© 2025 VITHAIKKUM KADAVUL. All Rights Reserved.</p>
     </footer>
 </body>
 </html>
